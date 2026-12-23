@@ -1,0 +1,14 @@
+# Agentify starter: Sales follow-up drafter (https://agentify.fyi/templates/sales-follow-up-drafter)
+# runsOn: agentcore
+# channels: embed
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Sales follow-up drafter"
+framework: eve
+config:
+  agentSlug: sales-follow-up-drafter
+model:
+  provider: bedrock-default
+  modelId: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompts:
+  system: ""
